@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Usha & Rudra ❤️</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  color: white;
+  background: linear-gradient(135deg,#ff758c,#ff7eb3,#9b5de5);
+  min-height: 100vh;
+  padding: 25px 15px;
+}
+.card {
+  max-width: 420px;
+  margin: 50px auto;
+  padding: 30px 20px;
+  background: rgba(255,255,255,.18);
+  border: 1px solid rgba(255,255,255,.4);
+  border-radius: 25px;
+  box-shadow: 0 10px 35px #77225555;
+}
+h1 { font-size: 32px; }
+.heart { font-size: 65px; }
+button {
+  padding: 14px 25px;
+  border: none;
+  border-radius: 25px;
+  background: white;
+  color: #e84378;
+  font-size: 17px;
+  cursor: pointer;
+}
+#message {
+  font-size: 19px;
+  margin-top: 25px;
+  line-height: 1.5;
+}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="heart">❤️</div>
+  <h1>Usha & Rudra</h1>
+  <h2>💕 Love Island 💕</h2>
+  <p>A Cute Little World</p>
+  <button onclick="showMessage()">Click Here ❤️</button>
+  <div id="message"></div>
+</div>
+<script>
+function showMessage() {
+ document.getElementById("message").innerHTML =
+ "Usha & Rudra ✨<br>Two special names, one beautiful story! 💖";
+}
+</script>
+</body>
+</html>
